@@ -1,0 +1,8 @@
+# secrets et données locales : jamais sur GitHub
+config.json
+rosters.local.json
+data/
+# environnement Python
+.venv/
+__pycache__/
+*.pyc

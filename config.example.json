@@ -1,0 +1,19 @@
+{
+  "token": "COLLE_ICI_LE_TOKEN_DU_BOT",
+  "guild_id": 0,
+  "wow_folder": "",
+  "savedvariables": "",
+  "timezone": "Europe/Paris",
+  "officer_channel": "bot",
+  "bot_channel": "bot",
+  "officer_roles": ["Administrateur / GM", "Officier"],
+  "role_names": {"tank": "TANK", "heal": "HEAL", "dps": "DPS"},
+  "sync_roles": true,
+  "discord_events": true,
+  "horizon_days": 7,
+  "reminder_hours": 3,
+  "deficit_ping_hours": 72,
+  "delete_finished_after_hours": 24,
+  "test_channel": "bot",
+  "blague_auteur": ""
+}
